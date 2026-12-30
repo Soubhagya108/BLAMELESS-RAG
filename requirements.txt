@@ -1,0 +1,8 @@
+
+Requirements
+ · TXT
+google-genai>=3.12.0
+sentence-transformers>=6.0.1
+pypdf
+python-dotenv
+ 
